@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Global Trade Treasury — Connextium</title>
+<meta name="description" content="One invoice, from recognition to settlement.">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/project.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Crect width='10' height='10' fill='%233550df'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/shell.css"></head>
+<body class="case" data-project="0" style="--c:#283d7f" id="top">
+<canvas aria-hidden="true">
+</canvas>
+<header>
+<a class="brand" href="/#top">Connextium</a>
+<nav id="primary" aria-label="Main">
+<a href="/projects/" aria-current="location">Projects</a>
+<a href="/approach/">Approach</a>
+<a href="/research/">Research</a>
+<a href="/about/">About</a>
+<a href="/contact/">Contact</a></nav>
+
+<button id="menu" aria-controls="primary" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+</header>
+<main>
+<div class="opening">
+<a href="/projects/">← All projects</a>
+<small class="kicker">01　 Case study</small>
+<h1>Global Trade Treasury</h1>
+<p>One invoice, from recognition to settlement.</p>
+<dl>
+<div>
+<dt>
+<small>Focus</small>
+</dt>
+<dd>Buyer treasury</dd>
+</div>
+<div>
+<dt>
+<small>Inputs</small>
+</dt>
+<dd>Matched invoice</dd>
+</div>
+<div>
+<dt>
+<small>Project type</small>
+</dt>
+<dd>Digital asset ledger</dd>
+</div>
+<div>
+<dt>
+<small>Output</small>
+</dt>
+<dd>Settlement record</dd>
+</div>
+</dl>
+</div>
+<div class="band">
+<div class="visual" role="img" aria-label="Illustrative product screens">
+</div>
+</div>
+<div class="layers">
+<small>Fig. 03 — The project in four layers</small>
+<div class="journey">
+<div class="pin" aria-hidden="true">
+<div>
+</div>
+</div>
+<div id="story">
+<article>
+<small>01 — Brief</small>
+<h3>How does a payment clear the right obligation?</h3>
+<small>Invoice INV–1048</small>
+</article>
+<article>
+<small>02 — Approach</small>
+<h3>Give the buyer, supplier and funder a common invoice reference.</h3>
+<small>Three parties · One reference</small>
+</article>
+<article>
+<small>03 — Detail</small>
+<h3>Separate the supplier advance from the buyer’s repayment.</h3>
+<small>Advance rate · 85%</small>
+</article>
+<article>
+<small>04 — Outcome</small>
+<h3>Reconcile the full amount even when cash moves in stages.</h3>
+<small>Buyer balance · $0</small>
+</article>
+</div>
+</div>
+</div>
+<div class="writing">
+<aside>
+<small>Illustrative outcome · USD</small>
+<strong>$20,400 advanced</strong>
+<p>$3,600 held back before charges</p>
+</aside>
+<div>
+<h2>Recognize the obligation</h2>
+<p>A supplier asks for early payment on a $24,000 invoice. In the Global Trade Treasury model, the buyer first matches the purchase order, receipt and invoice. In this simplified example, the buyer debits inventory and credits accounts payable by $24,000. The supplier’s request for funding leaves that amount unchanged.</p>
+<h2>Follow the funding</h2>
+<p>Finux Labs describes Accounts of Digital Assets (ADA) as separate records for the investor, supplier, buyer and platform. A funder sends USDC to escrow. At an illustrative 85% advance rate, the supplier receives the equivalent of $20,400. The remaining $3,600 is a holdback.</p>
+<p>The buyer still owes $24,000. If the creditor changes, treasury needs evidence of the assignment and the correct payment destination before updating its payable. Recording the advance as a buyer payment would understate the liability.</p>
+<h2>Close the right balance</h2>
+<p>At maturity, the buyer pays $24,000 into the settlement account. Escrow allocates principal and agreed yield to the funder, then releases the residual to the supplier after charges. The payment reference connects these entries to the original invoice.</p>
+<p>The GTT router evaluates liquidity, network fees and expected delay before selecting an execution route. A bank payout and a digital asset transfer can take different routes. Keep the routing decision, transaction identifier and proof of receipt together so operations can investigate a delay without sending a second payment.</p>
+<div class="references">
+<small>Source · Finux Labs</small>
+<p>GTT · Router design and ledger architecture</p>
+<a href="https://finuxlabs.github.io/gtt/routerwithledger/">Read the specification ↗</a>
+</div>
+</div>
+</div>
+<div class="plates">
+<figure>
+<div class="wide">
+</div>
+<figcaption>Treasury overview with separate balances for available funds and payments in transit.</figcaption>
+</figure>
+<figure>
+<div class="phones">
+<div>
+<small>01 / 03</small>
+<span>Accepted invoice</span>
+<strong>$24,000</strong>
+<i>
+</i>
+<span>Buyer obligation</span>
+</div>
+<div>
+<small>02 / 03</small>
+<span>Advance</span>
+<strong>$20,400</strong>
+<i>
+</i>
+<span>85% funded</span>
+</div>
+<div>
+<small>03 / 03</small>
+<span>Holdback</span>
+<strong>$3,600</strong>
+<i>
+</i>
+<span>Before charges</span>
+</div>
+</div>
+<figcaption>Funding schedule for a single accepted invoice.</figcaption>
+</figure>
+<figure>
+<div class="chart">
+<small>Connextium　 /　 USD</small>
+<h3>Funding split</h3>
+<div class="bar">
+<span>Supplier advance</span>
+<b>$20,400</b>
+<div>
+<i style="width:100.00%">
+</i>
+</div>
+</div>
+<div class="bar">
+<span>Gross holdback</span>
+<b>$3,600</b>
+<div>
+<i style="width:17.65%">
+</i>
+</div>
+</div>
+</div>
+<figcaption>The advance and holdback together equal the buyer’s obligation.</figcaption>
+</figure>
+</div>
+<div class="next">
+<div>
+<small>Next case study</small>
+<h2>
+<a href="/projects/agentic-negotiator/">Agentic Negotiator</a>
+</h2>
+<p>Compare supplier offers by landed cost and payment terms.</p>
+<a href="/projects/">All projects →</a>
+</div>
+<a class="band" href="/projects/agentic-negotiator/" style="--c:#b07c27" aria-label="Next project, Agentic Negotiator">
+<div class="visual">
+</div>
+</a>
+</div>
+</main>
+<footer>
+<div class="directory">
+<div><small>Index</small><a href="/projects/">Projects</a><a href="/approach/">Approach</a><a href="/research/">Research</a><a href="/about/">About</a></div>
+<div><small>Research notes</small><a href="/notes/token-structure-programme-101/" title="Token Structure Programme 101%">Token structure 101%</a><a href="/notes/stablecoin-settlement/">Stablecoin settlement</a><a href="/notes/payment-rail-reconciliation/">Payment rails</a><a href="/notes/invoice-financing/">Invoice financing</a><a href="/notes/ai-agent-authority/">AI oversight</a></div>
+<div><small>Projects</small><a href="/projects/global-trade-treasury/">Global Trade Treasury</a><a href="/projects/agentic-negotiator/">Agentic Negotiator</a><a href="/projects/verity/">Verity</a><a href="/projects/finance-decision-intelligence/">Finance Decision Intelligence</a></div>
+<div><small>Connextium</small><a href="/about/">About us</a><a href="/contact/">Contact</a><a href="/contact/#inquiry">Propose a collaboration</a></div>
+</div>
+<div class="wordmark">Connextium</div><div class="rail"><div class="copyright">© 2026 Connextium <div class="localTime">Vancouver · <time id="vancouverTime"></time></div></div><span>Finance &amp; Engineering</span><a href="#top">Back to top ↑</a></div></footer>
+<script src="/common.js">
+</script>
+<script src="/project.js">
+</script>
+</body>
+</html>

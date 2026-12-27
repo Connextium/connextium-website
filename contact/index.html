@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contact — Connextium</title><meta name="description" content="Discuss fintech research, industry partnerships and pilot projects with Connextium across payments, treasury, supply chain finance and applied AI."><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/contact/contact.css"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Crect width='10' height='10' fill='%23dddddd'/%3E%3C/svg%3E"><link rel="stylesheet" href="/shell.css"></head>
+<body id="top" class="contact"><canvas aria-hidden="true"></canvas>
+<header><a class="brand" href="/#top">Connextium</a><nav id="primary" aria-label="Main"><a href="/projects/">Projects</a><a href="/approach/">Approach</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/" aria-current="page">Contact</a></nav><button id="menu" aria-controls="primary" aria-label="Toggle menu" aria-expanded="false">Menu</button></header>
+<main>
+<div class="invitation">
+<small>Contact</small>
+<h1>Let’s work together.</h1>
+<p>What would you like to test? We welcome fintech researchers, banks and industry teams interested in joint studies, technical partnerships and pilots.</p>
+<div class="collaboration" role="group" aria-label="Explore collaboration opportunities"><div class="stack"></div></div>
+<dl>
+<div><dt>Email</dt><dd><a class="address" href="mailto:connexis@connexis.fi">connexis@connexis.fi</a></dd></div>
+<div><dt>Research</dt><dd><a href="/research/">Read our notes</a></dd></div>
+<div><dt>Partnerships</dt><dd><a href="/projects/">Explore our projects</a></dd></div>
+<div><dt>Time zone</dt><dd>Vancouver, Canada · Pacific</dd></div>
+</dl>
+</div>
+<form id="inquiry" method="dialog">
+<div class="pair">
+<label>Name<input name="sender" required autocomplete="name" placeholder="Your name" maxlength="90" pattern=".*\S.*"></label>
+<label>Email<input type="email" name="reply" required autocomplete="email" placeholder="you@company.com" maxlength="180"></label>
+</div>
+<div class="pair">
+<label>Organization<input name="org" autocomplete="organization" placeholder="Optional" maxlength="120"></label>
+<label>Collaboration type<span class="select"><select name="kind">
+<option>Exploratory conversation</option><option>Joint research</option><option>Industry partnership</option><option>Pilot project</option><option>Technical integration</option><option>Other inquiry</option>
+</select></span></label>
+</div>
+<label>Research area<span class="select"><select name="area">
+<option>Open to discussion</option><option>Cross-border payments</option><option>Stablecoins and settlement</option><option>Supply chain finance</option><option>Treasury and liquidity</option><option>AI in procurement and finance</option><option>Other</option>
+</select></span></label>
+<label>Message<textarea required name="message" rows="5" maxlength="1800" placeholder="What question are you exploring, and how could we work together?" aria-describedby="privacy"></textarea></label>
+<div class="delivery">
+<button class="cta" type="submit">Prepare email <span aria-hidden="true">→</span></button>
+<p id="privacy">Review your draft before opening your email app. Please omit confidential financial data.</p>
+</div>
+<div id="draft" hidden>
+<label>Your inquiry<textarea readonly id="output" rows="8"></textarea></label>
+<div class="options"><a id="compose">Open email app ↗</a><button type="button" id="copy">Copy inquiry</button><button type="button" id="edit">Edit message</button></div>
+<p id="hint">Send from your email app, or copy the inquiry into webmail and address it to <span class="recipient"></span>.</p><p id="status" role="status"></p>
+</div>
+</form>
+<div class="mobileEmail"><small>Email</small><a class="address"></a></div>
+</main>
+<footer>
+<div class="directory">
+<div><small>Index</small><a href="/projects/">Projects</a><a href="/approach/">Approach</a><a href="/research/">Research</a><a href="/about/">About</a></div>
+<div><small>Research notes</small><a href="/notes/token-structure-programme-101/" title="Token Structure Programme 101%">Token structure 101%</a><a href="/notes/stablecoin-settlement/">Stablecoin settlement</a><a href="/notes/payment-rail-reconciliation/">Payment rails</a><a href="/notes/invoice-financing/">Invoice financing</a><a href="/notes/ai-agent-authority/">AI oversight</a></div>
+<div><small>Projects</small><a href="/projects/global-trade-treasury/">Global Trade Treasury</a><a href="/projects/agentic-negotiator/">Agentic Negotiator</a><a href="/projects/verity/">Verity</a><a href="/projects/finance-decision-intelligence/">Finance Decision Intelligence</a></div>
+<div><small>Collaboration</small><a href="#inquiry" data-kind="Joint research">Joint research</a><a href="#inquiry" data-kind="Industry partnership">Industry partnerships</a><a href="#inquiry" data-kind="Pilot project">Pilot projects</a><a href="#inquiry" data-kind="Technical integration">Technical integration</a></div>
+</div>
+<div class="wordmark">Connextium</div><div class="rail"><div class="copyright">© 2026 Connextium <div class="localTime">Vancouver · <time id="vancouverTime"></time></div></div><span>Finance &amp; Engineering</span><a href="#top">Back to top ↑</a></div></footer>
+<script src="/common.js"></script><script src="/contact/contact.js"></script></body></html>

@@ -1,0 +1,48 @@
+.preface{padding-bottom:72px}
+.portfolio .entries{background:transparent;padding-block:0 128px}
+.entry{display:grid;grid-template-columns:1fr 2fr 2fr 1fr;gap:24px;align-items:start;padding:28px 0;border-top:var(--line);text-decoration:none;transition:transform .35s ease-out}
+.entry:last-child{border-bottom:var(--line)}
+.entry h2{font:400 22px/1.2 G,sans-serif;letter-spacing:-.035em;margin:0;max-width:none}
+.entry p{color:#b4b4b3;font:400 16px/1.55 G,sans-serif}
+.entry small{line-height:1.45;color:inherit}
+.entry small:last-child{text-align:right;line-height:1.75;color:#b4b4b3}
+.entry:is(:hover,:focus-visible){color:white}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .entry:is(:hover,:focus-visible){transform:translateX(10px)}
+}
+@media(max-width:1050px){
+ .entry{gap:16px;grid-template-columns:1fr 2fr 2fr 1.2fr}
+ .entry h2{font-size:20px}
+}
+@media(max-width:809.98px){
+ .preface{padding-bottom:40px}
+ .portfolio .entries{padding-bottom:72px}
+ .entry{grid-template-columns:1fr;gap:8px;padding:20px 0}
+ .entry h2,.entry p{grid-column:1/-1}
+ .entry small:last-child{text-align:left;line-height:1.45}
+ .entry small{font-size:11px}
+ .entry small br{display:none}.entry small span:before{content:" · "}
+}
+@media(prefers-reduced-motion:reduce){.preface h1 span{animation:none}}
+
+.portfolio main .reading{padding:0 var(--g) var(--section-space)}
+.portfolio main .reading .entries{padding:0}
+@media(min-width:810px){
+ .reading.journey .pin{grid-area:1/1/3/2;height:min(72svh,40vw);top:14svh}
+ .reading.journey .copy{margin-left:2vw}
+ .journey .entry{grid-template-columns:1fr auto;gap:10px 12px;align-content:center;min-height:clamp(158px,23svh,240px)}
+ .journey .entry small:last-child{grid-area:1/2;line-height:1.45}
+ .journey .entry small br{display:none}
+ .journey .entry small span:before{content:" · "}
+ .journey .entry h2,.journey .entry p{grid-column:1/-1}
+}
+@media(max-width:809.98px){
+ .reading.journey .entry{scroll-margin-top:calc(min(36svh,75vw) + 15px)}
+}
+@media(prefers-reduced-motion:reduce){
+ .portfolio .reading.journey .copy{margin:0;max-width:none}
+ .journey .entry{min-height:0}
+}
+@media(max-width:809.98px) and (min-height:521px){
+ .portfolio .reading.journey .interactivePin>div{width:min(calc(100% - 130px),34svh);margin-right:110px}
+}

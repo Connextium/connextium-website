@@ -1,0 +1,45 @@
+nav [aria-current]{text-decoration:underline;text-underline-offset:5px;text-decoration-color:#aaa}
+.preface{padding:clamp(76px,7.12vw,116px) var(--g) 40px}
+.preface small,.catalogue>small{display:block;line-height:16px}
+.preface h1{font-size:clamp(54px,6.55vw,100px);line-height:.95;letter-spacing:-.066em;margin:26px 0 28px -.045em}
+.preface p{font-size:18px;line-height:1.5;max-width:630px}
+.filters{margin-top:72px;display:flex;gap:8px;flex-wrap:wrap}
+.filters button{color:#eee;background:#151514;border:var(--line);height:44px;padding-inline:14px;font:12px M,monospace;letter-spacing:.045em;text-transform:uppercase;transition:color .2s,background .2s,border-color .2s}
+.filters button:hover{border-color:#eee}
+.filters button[aria-pressed=true]{color:#141413;background:#eeeee8}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.portfolio #projects{padding-block:0 128px;overflow:visible}
+.portfolio .wash{overflow:clip}
+.portfolio .tile[hidden]{display:none}
+.portfolio .grid{align-items:start}
+.portfolio .label h3{font:inherit;line-height:1.2;letter-spacing:inherit}
+.portfolio .tile .label{margin:18px 0 14px}
+.portfolio .tile:focus-visible{outline:2px solid white;outline-offset:5px}
+.portfolio .catalogue{padding-block:32px 124px;background:#10101244}
+.catalogue h2{font-size:clamp(36px,3.6vw,60px);margin:20px 0 48px}
+.lines a{display:grid;grid-template-columns:16% 32% 16% 18% 1fr;gap:12px;align-items:baseline;border-top:var(--line);padding:19px 0;text-decoration:none;letter-spacing:-.018em}
+.lines a:last-child{border-bottom:var(--line)}
+.lines small{color:#eee}.lines span:not(:first-of-type){font-size:14px;color:#bdbdbb}
+.lines a:is(:hover,:focus-visible) span:first-of-type{text-decoration:underline}
+.portfolio footer{background:#11111250}
+@media(prefers-reduced-motion:no-preference){
+ .preface small,.preface p,.filters{animation:enter .78s both}
+ .preface p{animation-delay:.2s}.filters{animation-delay:.32s}
+ .preface h1 span{animation:enter .85s var(--delay) both}
+ .portfolio .appear:not(h2){transition-delay:var(--delay,0ms)}
+ .portfolio .tile.playing{transition-delay:0s}
+ .lines a{transition:opacity .7s,translate .7s}
+}
+@media(max-width:809.98px){
+ .preface{padding-block:48px 32px}
+ .preface h1{font-size:clamp(37px,12.8vw,64px);line-height:1;margin:20px 0}
+ .preface p{font-size:16px}.filters{margin-top:40px}
+ .filters button{font-size:11px;padding-inline:11px}
+ .portfolio #projects{padding-bottom:72px}
+ .portfolio .catalogue{padding-block:24px 72px}
+ .catalogue h2{font-size:30px;margin:18px 0 34px}
+ .lines a{grid-template-columns:24px 1fr auto;gap:6px 10px}
+ .lines span:nth-of-type(2){grid-column:2;grid-row:2}
+ .lines span:nth-of-type(3){display:none}
+ .lines small:last-child{grid-row:1;grid-column:3}
+}

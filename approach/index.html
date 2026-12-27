@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Approach — Connextium</title><meta name="description" content="How Connextium studies treasury decisions, builds fintech prototypes and tests payment controls against real-world exceptions."><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/projects/work.css"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Crect width='10' height='10' fill='%233550df'/%3E%3C/svg%3E"><link rel="stylesheet" href="/approach/approach.css"><link rel="stylesheet" href="/shell.css"></head>
+<body id="top" class="portfolio"><canvas aria-hidden="true"></canvas>
+<header><a class="brand" href="/#top">Connextium</a><nav id="primary" aria-label="Main"><a href="/projects/">Projects</a><a href="/approach/" aria-current="page">Approach</a><a href="/research/">Research</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><button id="menu" aria-controls="primary" aria-label="Toggle menu" aria-expanded="false">Menu</button></header>
+<main>
+<div class="preface">
+<small>Method — Research &amp; engineering</small>
+<h1><span>Approach</span></h1>
+<p>We start with a decision a treasury team has to make. Then we trace the evidence, build a prototype and try to prove it wrong.</p>
+</div>
+<section class="method" aria-labelledby="methodTitle">
+<small>01 — Research method</small>
+<h2 id="methodTitle">What should the buyer pay?</h2>
+<div class="journey">
+<div class="pin" aria-hidden="true"><div></div></div>
+<div id="story">
+<article><small>01 — Question</small><h3>Set a baseline</h3>
+<p>A buyer orders 500 parts at $50 each. The invoice matches the order, but 20 parts arrive damaged. Would checking the delivery record change the amount a reviewer approves?</p>
+<small>Illustrative case · USD 25,000 invoiced</small></article>
+<article><small>02 — Evidence</small><h3>Trace the difference</h3>
+<p>Match each invoice line to the order and receiving record. If both parties agree to pay for 480 accepted parts, the buyer can approve $24,000. The disputed $1,000 stays open.</p>
+<small>Order · Receipt · Buyer approval</small></article>
+<article><small>03 — Prototype</small><h3>Define who can act</h3>
+<p>Give the software permission to propose a split. An authorized reviewer must confirm the amount and beneficiary before treasury can release funds. A change to either field triggers a fresh review.</p>
+<small>Recommendation · Approval · Release</small></article>
+<article><small>04 — Evaluation</small><h3>Replay the exception</h3>
+<p>Run the same cases through the original workflow and the prototype. Vary one fact at a time, such as a late receipt. Compare incorrect approvals, unnecessary holds and time spent in review.</p>
+<small>Test cases · Review time · Error analysis</small></article>
+</div></div></section>
+<section class="checks">
+<small>02 — Fintech engineering</small>
+<h2>What happens when a payment goes wrong?</h2>
+<div class="tests">
+<article><small>01 / Missing evidence</small><div><h3>The receipt arrives late</h3><p>Keep the invoice pending until the receipt arrives. Record when the goods arrived and when the system learned about them. A reviewer should be able to reconstruct what was known at approval time.</p></div><a href="/projects/verity/">Verity ↗</a></article>
+<article><small>02 / Duplicate request</small><div><h3>The bank times out</h3><p>Give each payment instruction a unique reference. If the bank stops responding, check its status before retrying. Test that a repeated request cannot create a second payment for the same instruction.</p></div><a href="/projects/global-trade-treasury/">Global Trade Treasury ↗</a></article>
+<article><small>03 / Reconciliation</small><div><h3>The payment comes back</h3><p>Link the return to the original transfer and post a separate reversal. Reopen the payable and refresh the cash forecast. The original payment and the reason for its return should both remain visible.</p></div><a href="/notes/payment-rail-reconciliation/">Payment records ↗</a></article>
+</div>
+</section>
+<section class="closing"><small>03 — Research practice</small><h2>What would change our conclusion?</h2>
+<p>A faster review can still miss a disputed invoice. We separate timing from accuracy and record which cases failed. Before proposing a pilot, we identify assumptions that need a partner’s data, such as how often receipts arrive late or payments return.</p>
+<div class="actions"><a class="cta" href="/research/">Read research <span>→</span></a><a href="/contact/#inquiry">Propose a study</a></div></section>
+</main>
+<footer>
+<div class="directory">
+<div><small>Index</small><a href="/projects/">Projects</a><a href="/approach/">Approach</a><a href="/research/">Research</a><a href="/about/">About</a></div>
+<div><small>Research notes</small><a href="/notes/token-structure-programme-101/" title="Token Structure Programme 101%">Token structure 101%</a><a href="/notes/stablecoin-settlement/">Stablecoin settlement</a><a href="/notes/payment-rail-reconciliation/">Payment rails</a><a href="/notes/invoice-financing/">Invoice financing</a><a href="/notes/ai-agent-authority/">AI oversight</a></div>
+<div><small>Projects</small><a href="/projects/global-trade-treasury/">Global Trade Treasury</a><a href="/projects/agentic-negotiator/">Agentic Negotiator</a><a href="/projects/verity/">Verity</a><a href="/projects/finance-decision-intelligence/">Finance Decision Intelligence</a></div>
+<div><small>Connextium</small><a href="/about/">About us</a><a href="/contact/">Contact</a><a href="/contact/#inquiry">Propose a collaboration</a></div>
+</div>
+<div class="wordmark">Connextium</div><div class="rail"><div class="copyright">© 2026 Connextium <div class="localTime">Vancouver · <time id="vancouverTime"></time></div></div><span>Finance &amp; Engineering</span><a href="#top">Back to top ↑</a></div></footer>
+<script src="/common.js"></script><script src="/approach/approach.js"></script></body></html>

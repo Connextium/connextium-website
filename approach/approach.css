@@ -1,0 +1,32 @@
+.portfolio .preface{padding-bottom:clamp(60px,7vw,112px)}
+.portfolio .method,.portfolio .checks,.portfolio .closing{border-top:var(--line);padding-block:clamp(64px,7vw,112px);background:#10101266}
+.portfolio .method{background:#10101230;padding-bottom:0}
+.portfolio h2{font-size:clamp(40px,3.65vw,64px);max-width:21em;margin:20px 0 36px}
+.portfolio .journey{margin-top:0}
+.portfolio #story{padding:0}
+.portfolio #story article{min-height:71svh}
+.portfolio #story h3{font-weight:300;line-height:1.1}
+.tests article{display:grid;grid-template-columns:24% 1fr 24%;gap:24px;border-top:var(--line);padding-block:32px;align-items:baseline}
+.tests article:last-child{border-bottom:var(--line)}
+.tests h3{font-size:24px;letter-spacing:-.04em;font-weight:400;margin-bottom:12px}
+.tests p{font-size:16px;line-height:1.55;color:#c5c5c2}
+.tests a{justify-self:end;text-decoration:none;transition:transform .3s}
+.tests a:is(:focus-visible,:hover){transform:translateX(-6px);text-decoration:underline}
+.closing p{max-width:36em}
+.closing .actions{animation:none}
+@media(max-width:809.98px){
+ .portfolio h2{font-size:32px;margin-bottom:26px}
+ .portfolio .pin{width:calc(100% + 2 * var(--g));margin-inline:calc(-1 * var(--g));height:min(42svh,95vw);aspect-ratio:auto;display:grid;place-items:center;overflow:hidden;background:#141413}
+ .pin>div{position:relative;height:100%;aspect-ratio:1}
+ .portfolio #story article{min-height:58svh;padding-block:34px}
+ .tests article{display:block;padding-block:24px}
+ .tests h3{margin-top:14px;font-size:21px}
+ .tests a{display:inline-block;margin-top:16px}
+ .closing .actions{flex-wrap:wrap;gap:20px}
+}
+@media(max-height:520px) and (max-width:809.98px){.portfolio .pin{height:28svh}.portfolio #story article{min-height:72svh}}
+@media(prefers-reduced-motion:reduce){
+ .portfolio .pin{display:none}.portfolio .journey{display:block}
+ .portfolio #story article{min-height:0;max-width:620px;padding-block:32px}
+ .portfolio h1 span{animation:none}
+}

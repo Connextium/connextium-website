@@ -1,0 +1,37 @@
+.lead,.reading,.nextNote{padding-inline:var(--g)}
+.lead{padding-block:70px 56px;border-bottom:var(--line)}
+.lead small{display:flex;gap:1.5em;color:#bababc;animation:enter .6s both}
+.lead h1{max-width:1000px;font-size:clamp(58px,6.55vw,88px);line-height:.96;letter-spacing:-.066em;margin:26px 0 28px -.04em}
+.lead p{font-size:clamp(30px,3vw,40px);letter-spacing:-.045em;line-height:1.12;font-weight:300;max-width:860px;color:#bdbdb9;animation:enter .78s .32s both}
+.reading{display:grid;grid-template-columns:1fr min(50%,600px);gap:24px;padding-block:64px 112px;background:#11111250}
+.reading aside{align-self:start;padding-top:9px;font-size:15px}
+.reading aside small{display:block;margin-top:24px}
+.copy p,.copy li,.nextNote p{font-size:18px;line-height:1.58;letter-spacing:-.018em;color:#deded9}
+.copy p{margin-bottom:22px}
+.copy h2{margin:42px 0 20px;font-size:28px;letter-spacing:-.038em;font-weight:400;line-height:1.15}
+.copy ul,.copy ol{margin:0;padding-left:1.4rem}
+.copy li{padding-left:3px;margin-bottom:10px}
+.copy ol li{font-size:16px;scroll-margin-top:80px;padding:6px;overflow-wrap:anywhere}
+.copy ol li:target{background:#394674;color:white}
+.copy a{color:inherit;text-decoration-thickness:1px;text-decoration-color:#aaa}
+.copy a:is(:hover,:focus-visible){color:#becaff}
+.copy .cite{font:13px M;vertical-align:super;text-decoration:none;color:#bac7ff;white-space:nowrap;line-height:0}
+.nextNote{border-top:var(--line);display:block;text-decoration:none;padding-block:65px 110px}
+.nextNote h2{margin:24px 0 16px;line-height:1.05;font-size:clamp(34px,3.6vw,52px)}
+.nextNote p{max-width:640px;color:#bdbdb9}
+.nextNote:hover{color:white;background:#ffffff07}
+.nextNote:hover h2{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+.note footer{border-top:var(--line)}
+.note .lead h1 span,.note .nextNote h2 span{display:inline-block}
+.note .nextNote h2.show span{animation:enter .68s calc(var(--i)*55ms) both}
+@media(max-width:809.98px){
+ .lead{padding-block:44px 36px}
+ .lead small{flex-direction:column;gap:8px;font-size:11px}
+ .lead h1{font-size:clamp(39px,12.8vw,64px);margin:22px 0;line-height:1}
+ .lead p{font-size:26px}
+ .reading{display:block;padding-block:34px 64px}
+ .reading aside{padding:0 0 34px}.reading aside small{margin-top:17px}
+ .copy h2{font-size:24px;margin:34px 0 16px}
+ .copy p,.copy li,.nextNote p{font-size:16px}
+ .nextNote{padding-block:46px 64px}
+}
