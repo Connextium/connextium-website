@@ -10,6 +10,11 @@ nav [aria-current]{text-decoration:underline;text-underline-offset:5px;text-deco
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .portfolio #projects{padding-block:0 128px;overflow:visible}
 .portfolio .wash{overflow:clip}
+.portfolio #gallery .visual{
+ background:transparent;
+ outline:var(--line);
+ outline-offset:-1px;
+}
 .portfolio .tile[hidden]{display:none}
 .portfolio .grid{align-items:start}
 .portfolio .label h3{font:inherit;line-height:1.2;letter-spacing:inherit}
