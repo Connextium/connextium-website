@@ -1,0 +1,43 @@
+#framework:not(:has(.leaf)){display:none}
+#framework{height:calc(100svh + clamp(2400px,390svh,3800px));border-bottom:var(--line)}
+#framework .stage{position:sticky;top:0;height:100svh;display:grid;grid-template-columns:40% 60%;padding:0 var(--g);align-items:center;overflow:clip}
+#framework .guide{max-width:420px}
+#framework h2{margin:18px 0;font:400 clamp(32px,4vw,66px)/1 G,sans-serif;letter-spacing:-.06em}
+#framework .guide p{font:400 16px/1.5 G,sans-serif;color:#ccc;max-width:34ch}
+#framework .controls{display:flex;align-items:center;gap:8px;margin:22px 0}
+#framework button,#framework select{border:var(--line);height:44px;background:#171717;color:#eee}
+#framework select{min-width:0;flex:1;font:14px G,sans-serif;padding:0 8px;cursor:pointer;text-overflow:ellipsis}
+#framework button{width:44px;text-align:center;font:20px G,sans-serif}
+#framework button:disabled{opacity:.4;cursor:default}
+#framework button:enabled:hover{color:#111;background:white}
+#framework .skip{font:14px G,sans-serif;text-underline-offset:4px}
+#framework .folio{position:relative;width:100%;height:100%;overflow:clip;mask-image:linear-gradient(transparent,#000 10% 90%,transparent)}
+#framework .leaf{position:absolute;top:50%;left:50%;transform-origin:0 0;width:400px;height:640px;display:flex;flex-direction:column;padding:24px;overflow:hidden;color:#171717;background:linear-gradient(white,#f7f7f7);text-decoration:none;will-change:transform;text-align:left}
+#framework .dark{background:linear-gradient(#171717,#232323);color:white}
+#framework .leaf:after{content:"";position:absolute;inset:0;background:linear-gradient(#0002,#000 98%);opacity:var(--shade);pointer-events:none}
+#framework .leaf:focus-visible{outline:4px solid #7399ff;outline-offset:-5px}
+#framework .figure{position:static;z-index:auto;width:352px;height:346px;flex:none;transition:scale .45s}
+#framework .leaf:hover .figure{scale:1.016}
+#framework h3{font:500 30px/1.04 G,sans-serif;letter-spacing:-.05em;margin:18px 0 10px}
+#framework .leaf:first-child h3{font-size:60px;letter-spacing:-.075em;margin:10px 0 24px}
+#framework .sub{font:20px/1.25 G,sans-serif;letter-spacing:-.025em}
+#framework .leaf p{font:16px/1.4 G,sans-serif;margin:0;opacity:.86}
+#framework .leaf .push{margin-top:auto}
+#framework .meta{display:flex;justify-content:space-between;align-items:center;font-size:15px;margin-top:16px}
+#framework b{font:24px G,sans-serif}
+#framework .leaf:last-child h3{font-size:48px;margin-bottom:50px}
+#framework .entry{border-top:1px solid #aaa;padding:24px 0;font-size:23px;letter-spacing:-.03em}
+#framework .entry small{display:block;margin-bottom:8px;color:#ccc}
+@media(max-width:809.98px){
+ #framework .stage{grid-template-columns:100%;grid-template-rows:auto minmax(0,1fr);padding-top:16px}
+ #framework .guide{max-width:none;display:grid;grid-template-columns:1fr auto;align-items:center}
+ #framework .guide p,#framework .guide h2{display:none}
+ #framework .controls{grid-area:2/1/3/3;margin:12px 0}
+ #framework .skip{font-size:13px}
+}
+@media(max-height:500px){
+ #framework .stage{grid-template-columns:49% 51%;grid-template-rows:100%;padding-top:0}
+ #framework .guide{display:block}
+ #framework .guide h2,#framework .guide p{display:none}
+ #framework .controls{margin:10px 0;gap:3px}
+}
