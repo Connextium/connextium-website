@@ -38,17 +38,17 @@ footer :focus-within.appear{opacity:1;translate:none;transition:none}
  .journey #story{padding:0}
  .journey #story article{min-height:0;max-width:640px;padding:32px 0}
 }
-footer .rail{padding:14px 0 16px;font-size:10.5px}
+footer .rail{padding:9px 0 10px;font-size:9.5px}
 footer .copyright{display:flex;align-items:center;gap:24px;white-space:nowrap}
 footer .localTime{font-variant-numeric:tabular-nums}
 @media(max-width:809.98px){
- footer .rail{flex-wrap:wrap;gap:9px 12px;font-size:clamp(10px,2.7vw,10.5px)}
+ footer .rail{flex-wrap:wrap;gap:5px 12px}
  footer .rail>span:not(:first-child){display:inline}
  footer .copyright{gap:16px}
  footer .rail>a{margin-left:auto}
 }
 @media(max-width:590px){
- footer .copyright{width:100%;justify-content:space-between;gap:6px;font-size:clamp(10px,2.7vw,11px)}
+ footer .copyright{width:100%;justify-content:space-between;gap:6px}
 }
 
 /* Shared title scale and inset for page introductions. */
