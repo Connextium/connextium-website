@@ -24,7 +24,7 @@
    ["Cash forecast", "$5,000 gap", "Revised payment", "$49,000", "Cash available", "$44,000", "Decision", "Treasury review"],
    ["Beneficiary change", "New account", "Source", "Supplier email", "Verify via", "Known contact", "Evidence", "Call record"],
    ["Release controls", "Fresh review", "Beneficiary changed", "Stop release", "Amount changed", "Reapprove", "Duplicate request", "Prior result"]]},
-  "token-structure-programme-101":{"tag": "TSP–01", "desc": "Token ownership and dividend payment example", "records": [["Holder register", "250 receipts", "Monday close", "Maya", "Tuesday transfer", "Maya → Leo", "After transfer", "Leo"],
+  "token-structure-programme-101":{"tag": "TSP–01", "desc": "Asset ownership and dividend payment example", "records": [["Holder register", "250 receipts", "Monday close", "Maya", "Tuesday transfer", "Maya → Leo", "After transfer", "Leo"],
    ["Custody record", "1,000 shares", "Backing", "1,000 shares", "Receipts per share", "10", "Total receipts", "10,000"],
    ["Dividend allocation", "$20 due to Maya", "Per share", "$0.80", "Per receipt", "$0.08", "Eligible receipts", "250"],
    ["Payment reconciliation", "$780 paid", "Distribution", "$800", "Returned", "$20", "Outstanding", "$20"]]}

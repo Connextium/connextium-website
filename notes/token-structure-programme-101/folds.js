@@ -1,22 +1,22 @@
 (()=>{
 // Adapted from Connextium/TSP-101, dist/book.js. Native page scroll drives vertical hinges.
 const chapters=[
-['tokenization','Tokenization Mechanisms & Representation','Which record establishes a holder’s claim when a token changes hands?',5],
+['tokenization','Asset Digitalization Mechanisms & Representation','Which record establishes a holder’s claim when an asset changes hands?',5],
 ['rwa','Real-World Assets & Securities','Who holds the underlying asset, and who receives its income?',3],
 ['money','Funding & Settlement Instruments','When can a seller redeem the payment and use the proceeds?',2],
-['capital','Token & Capital Flow Architecture','Follow investor funds from the first commitment to the final distribution.',3],
+['capital','Asset & Capital Flow Architecture','Follow investor funds from the first commitment to the final distribution.',3],
 ['liquidity','Liquidity & FX Market Structures','How do spreads, exchange rates and market hours affect the cost of a trade?',2],
 ['settlement','Settlement, Finality & Synchronization','What evidence shows that both parties have fulfilled their obligations?',2],
 ['dlt','DLT & Ledger Coordination','How can separate ledgers agree on the same transfer of value?',2],
 ['controls','Institutional Controls & Resilience','Who can move an asset, and how can an auditor verify the full position?',2],
 ['governance','Governance & Autonomous Financial Operations','How far can a financial agent act under a signed mandate?',3]]
 const domains=['Instruments & Assets','Capital & Markets','Infrastructure & Assurance'],num=n=>String(n).padStart(2,'0'),base='/reports/tokenization/',brief=base+'eu-token-framework-brief/',cases=base+'rights-lifecycle-eu-framework/'
-const pages=[['/reports/tokenization/eu-token-framework-brief/',`<h3>Token<br>Framework</h3><div class="sub">Independent research on tokenization<br>and financial structures.</div><p class="push">Trace a token from the right it represents to the asset that backs it, the markets it moves through and the records that prove settlement.</p><div class="meta">TSP–01 &nbsp; / &nbsp; Research Edition 02 <b>↗</b></div>`],...chapters.map(([slug,title,q,n],i)=>['/research/'+slug+'/',`<canvas class="figure" width="704" height="692"></canvas><h3>${title}</h3><p>${q}</p><div class="push"></div><div class="meta">Chapter ${num(i+1)} &nbsp; / &nbsp; ${n} reports <b>↗</b></div>`]),['/reports/',`<h3>Reports</h3>${domains.map((d,i)=>'<div class="entry"><small>0'+(i*3+1)+' – 0'+(i*3+3)+'</small>'+d+'</div>').join('')}<div class="push"></div><div class="meta">All 24 reports & references <b>↗</b></div>`]]
+const pages=[['/reports/tokenization/eu-token-framework-brief/',`<h3>Asset<br>Framework</h3><div class="sub">Independent research on asset digitalization and financial structures.</div><p class="push">Trace an asset through the markets where it trades. Check the rights it represents, what backs it and which records prove settlement.</p><div class="meta">TSP–01 &nbsp; / &nbsp; Research Edition 02 <b>↗</b></div>`],...chapters.map(([slug,title,q,n],i)=>['/research/'+slug+'/',`<canvas class="figure" width="704" height="692"></canvas><h3>${title}</h3><p>${q}</p><div class="push"></div><div class="meta">Chapter ${num(i+1)} &nbsp; / &nbsp; ${n} reports <b>↗</b></div>`]),['/reports/',`<h3>Reports</h3>${domains.map((d,i)=>'<div class="entry"><small>0'+(i*3+1)+' – 0'+(i*3+3)+'</small>'+d+'</div>').join('')}<div class="push"></div><div class="meta">All 24 reports & references <b>↗</b></div>`]]
 
 const root=document.querySelector('#framework'),book=root.querySelector('.folio');
 const reduce=matchMedia('(prefers-reduced-motion: reduce)');
 const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
-const names=['Token Framework',...chapters.map(c=>c[1]),'Reports & references'];
+const names=['Asset Framework',...chapters.map(c=>c[1]),'Reports & references'];
 const sheets=pages.map(([path,html],i)=>{
  const sheet=document.createElement('a');
  sheet.className='leaf'+(i===10?' dark':'');
