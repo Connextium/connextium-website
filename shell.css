@@ -239,10 +239,15 @@ main #projects .tile .label{margin-block:16px 9px}
 #projects .tile .cut{display:block;opacity:1;animation:none}
 #projects .tile .cut svg{top:26%;transform:scale(1.3);transition:transform .55s ease-in-out}
 #projects .tile .legend{pointer-events:none}
-#projects .tile :is(.art0,.art3) .cut svg{
+body:not(.portfolio) #projects .tile .visual{
+ background:transparent;
+ outline:var(--line);
+ outline-offset:-1px;
+}
+.portfolio #projects .tile :is(.art0,.art3) .cut svg{
  transform:translateY(calc(var(--y)*.82)) matrix(.85,-.36,.61,.45,0,0);
 }
-#projects .tile.playing :is(.art0,.art3) .cut svg{animation-delay:-3.2s}
+.portfolio #projects .tile.playing :is(.art0,.art3) .cut svg{animation-delay:-3.2s}
 
 /* Independent from the pointer tilt on the inner stack. */
 .heroDrift{position:absolute;inset:0}
