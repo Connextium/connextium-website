@@ -244,6 +244,11 @@ body:not(.portfolio) #projects .tile .visual{
  outline:var(--line);
  outline-offset:-1px;
 }
+/* On the homepage, start both treasury cards at the aligned, tilted 27% frame. */
+body:not(.portfolio) #projects .tile :is(.art0,.art3) .cut svg{
+ transform:matrix(.85,-.36,.61,.45,0,0);
+}
+body:not(.portfolio) #projects .tile.playing :is(.art0,.art3) .cut svg{animation-delay:-1.728s}
 .portfolio #projects .tile :is(.art0,.art3) .cut svg{
  transform:translateY(calc(var(--y)*.82)) matrix(.85,-.36,.61,.45,0,0);
 }
