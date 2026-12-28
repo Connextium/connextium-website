@@ -46,3 +46,7 @@
 @media(max-width:809.98px) and (min-height:521px){
  .portfolio .reading.journey .interactivePin>div{width:min(calc(100% - 130px),34svh);margin-right:110px}
 }
+
+.reading .interactivePin .layerName{white-space:normal;line-height:1.1}
+.reading .interactivePin .layerName span{max-width:calc(14ch + 6cqw + 8px)}
+.reading .interactivePin .layerName span:before{flex-shrink:0}

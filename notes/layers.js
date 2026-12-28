@@ -3,7 +3,7 @@
  const labels=anchors.map(el=>el.dataset.layer);
  const articles={
   research:{tag:"RESEARCH",desc:"Explore Connextium’s four research themes",records:[
-   ["Tokenized assets","Who owns it?","Ownership","Holder register","Custody","Underlying assets","Entitlements","Dividend rights"],
+   ["Digital assets","Who owns it?","Ownership","Holder register","Custody","Underlying assets","Entitlements","Dividend rights"],
    ["Payments and settlement","Cash received?","Transfer","Confirmation","Settlement","Available funds","Reconciliation","Invoice reference"],
    ["Invoice financing","$20,400","Accepted amount","$24,000","Advance rate","85%","Reserve","$3,600"],
    ["AI governance","Who decides?","Buyer","Defines the mandate","Agent","Compares offers","Approver","Accepts terms"]
