@@ -2,10 +2,10 @@ nav [aria-current]{text-decoration:underline;text-underline-offset:5px;text-deco
 nav a,.brand,.directory a{transition:color .22s}
 nav a:hover,.brand:hover,.directory a:hover{color:#bbb}
 footer>.directory{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding:clamp(28px,3vw,48px) 0 0;font:400 12px/1.4 G,sans-serif;letter-spacing:-.018em}
-.directory small,.directory a{display:block;width:fit-content;overflow-wrap:anywhere}
+.directory small,.directory a{color:#b4b4b3;display:block;width:fit-content;overflow-wrap:anywhere}
 .directory small{margin-bottom:6px;font-size:9.5px}
 .directory a{margin-top:3px;text-decoration:none}
-.directory a:hover{text-decoration:underline}
+.directory a:is(:hover,:focus-visible){text-decoration:underline}
 .wordmark{padding:16px 0 12px;font:300 min(4vw,62px)/1.05 G,sans-serif;letter-spacing:-.078em}
 body footer .directory>div.appear,body footer .wordmark.appear{transition-delay:var(--stagger,0ms)}
 footer :focus-within.appear{opacity:1;translate:none;transition:none}
