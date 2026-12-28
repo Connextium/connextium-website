@@ -4,10 +4,11 @@ nav [aria-current]{text-decoration:underline;text-underline-offset:5px;text-deco
 .profile section:nth-child(2){border-bottom:var(--line)}
 .profile main small{display:block;font-size:12px;line-height:1.4}
 .profile main p{font-size:16px;line-height:1.52;letter-spacing:-.017em;color:#d0d0cd;max-width:600px}
-.mark{width:64px;aspect-ratio:1.95;position:relative;overflow:hidden;filter:drop-shadow(0 0 1px #ffffffa6) drop-shadow(0 0 9px #93bfff33)}
+.identity{display:flex;flex-wrap:wrap;column-gap:8px;align-items:center;align-content:start}
+.mark{order:1;width:32px;aspect-ratio:1.95;position:relative;overflow:hidden;filter:drop-shadow(0 0 1px #ffffffa6) drop-shadow(0 0 9px #93bfff33)}
 .mark img{position:absolute;width:150%;height:auto;max-width:none;left:-30%;top:-55%}
-.identity small{margin:16px 0;color:#eee}
-.profile .identity p{font-size:14px;color:#aaa}
+.identity small{color:#eee}
+.profile .identity p{order:2;flex-basis:100%;margin:8px 0 0;font-size:14px;color:#aaa}
 .statement h1{font-size:clamp(62px,6.55vw,100px);line-height:.95;margin:20px 0 24px -.045em;letter-spacing:-.065em;max-width:10em;text-wrap:balance}
 .statement p+p{margin-top:20px}
 .profile .statement p:first-of-type{font-size:18px;line-height:1.5;color:#eeeee8}
@@ -36,7 +37,7 @@ nav [aria-current]{text-decoration:underline;text-underline-offset:5px;text-deco
 @media(max-width:809.98px){
  .profile section:not(.hero){padding-block:56px}
  .profile section.bio{display:block;padding-block:48px 64px}
- .identity{margin-bottom:42px}.mark{width:52px}.identity small{margin:12px 0 8px}
+ .identity{margin-bottom:42px}.mark{width:28px}
  .statement h1{font-size:clamp(40px,12.5vw,65px);margin-block:18px 22px;line-height:1}
  .profile .statement p:first-of-type{font-size:17px}
  .profile h2{font-size:32px;margin:18px 0 34px}
